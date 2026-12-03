@@ -1,0 +1,26 @@
+class Equipamento:
+   def __init__ (self, nome, qtd, valor_unitario ):
+        self.nome = nome
+        self.qtd = qtd
+        self.valor_unitario = valor_unitario (float)
+
+   def listarTudo(self):
+    for arg in dir(self):
+      if not arg.startswith('')and not callable(getattr(self, arg==arg)):
+          valor = getattr(self,arg)
+          print("{}: {}".format(arg, valor))
+
+
+class Inventario:
+    def __init__ (self):
+        self.inventario = []
+
+    def cadastrar(self, nome, qtd, valor_unitario):
+        novo = Equipamento(nome, qtd, valor_unitario)
+        self.equipamentos.append(novo)
+        print(f"'{nome}' cadastrado com sucesso!")
+
+    def listarInventario:(
+
+
+
