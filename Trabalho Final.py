@@ -10,6 +10,15 @@ class Equipamento:
           valor = getattr(self,arg)
           print("{}: {}".format(arg, valor))
 
+    def listarEspecifico (self, atributo):
+       valor = getattr(self, atributo)
+       print("{}: {}".format(atributo, valor))
+
+    def updateAtributo(self, atributo):
+        valor = input("Digite um novo valor para {}: ".format(atributo))
+        setattr(self, atributo, valor)
+
+
 
 class Inventario:
     def __init__ (self):
@@ -20,8 +29,10 @@ class Inventario:
         self.equipamentos.append(novo)
         print(f"'{nome}' cadastrado com sucesso!")
 
-    def listarInventario:
-    def
+    
+       
+    
+    
 
 
 
