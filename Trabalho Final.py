@@ -20,7 +20,8 @@ class Inventario:
         self.equipamentos.append(novo)
         print(f"'{nome}' cadastrado com sucesso!")
 
-    def listarInventario:(
+    def listarInventario:
+    def
 
 
 
