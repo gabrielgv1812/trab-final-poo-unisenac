@@ -25,7 +25,7 @@ class Equipamento:
        self.quantidade -= qtd
        print("Empréstimo de {} '{}' registrado.".format(qtd, self.nome))
 
-    def devolver(self, qtd)
+    def devolver(self, qtd):
        self.quantidade += qtd
        print("Devolução de {} '{}' registrada.".format(qtd, self.nome))
        
