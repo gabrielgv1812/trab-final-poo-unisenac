@@ -18,6 +18,14 @@ class Equipamento:
         valor = input("Digite um novo valor para {}: ".format(atributo))
         setattr(self, atributo, valor)
 
+    def valorTotal(self, atributo):
+       return self.valor_unitario
+
+    def emprestar(self, qtd):
+       self.quantidade = qtd
+       print("Empréstimo de {} '{}' registrado.".format(qtd, self.nome))
+
+
 
 
 class Inventario:
