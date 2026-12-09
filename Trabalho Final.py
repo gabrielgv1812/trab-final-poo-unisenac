@@ -28,11 +28,10 @@ class Equipamento:
     def devolver(self, qtd):
        self.quantidade += qtd
        print("Devolução de {} '{}' registrada.".format(qtd, self.nome))
+
+
        
     
-
-
-
 
 class Inventario:
     def __init__ (self):
@@ -42,6 +41,9 @@ class Inventario:
         novo = Equipamento(nome, qtd, valor_unitario)
         self.equipamentos.append(novo)
         print(f"'{nome}' cadastrado com sucesso!")
+
+    def buscar(self,nome):
+       
 
     
        
