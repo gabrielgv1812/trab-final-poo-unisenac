@@ -81,7 +81,6 @@ if __name__ == "__main__":
         print("5 - Excluir Equipamento")
         print("0 - Sair")
 
-        # ⚠️ Equívoco 8: sem try/except e sem validar se é dígito
         opcao = input("Escolha uma opção: ")
 
         if opcao == '1':
@@ -89,7 +88,6 @@ if __name__ == "__main__":
                 nome = input("Nome do equipamento (ou 'FIM' para encerrar): ").strip()
                 if nome.upper() == 'FIM':
                     break
-                # ⚠️ Equívoco 9: sem try/except — se digitar letra, quebra
                 qtd = int(input("Quantidade inicial: "))
                 valor = float(input("Valor unitário: R$ "))
                 inv.cadastrar(nome, qtd, valor)
@@ -119,7 +117,7 @@ if __name__ == "__main__":
             print("[Exclusão — ainda não implementado]")
 
         elif opcao == '0':
-            print("Encerrando... Até logo!")
+            print("Encerrando, Até logo!")
             break
         else:
             print("Opção inválida!")
